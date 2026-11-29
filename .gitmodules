@@ -1,0 +1,8 @@
+[submodule "third_party/liboqs"]
+	path = third_party/liboqs
+	url = https://github.com/open-quantum-safe/liboqs
+	shallow = true
+[submodule "third_party/liboqs-python"]
+	path = third_party/liboqs-python
+	url = https://github.com/open-quantum-safe/liboqs-python
+	shallow = true

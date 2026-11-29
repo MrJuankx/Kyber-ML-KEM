@@ -1,0 +1,12 @@
+# Dependencias Python (versiones usadas en las mediciones). liboqs-python se instala
+# aparte desde third_party/liboqs-python (submódulo fijado al tag 0.16.0.2).
+cryptography==50.0.2
+matplotlib==3.11.2
+# Herramientas de compilación y de las pruebas oficiales de liboqs / liboqs-python
+cmake==4.4.5
+ninja==1.13.2
+pytest==9.2.0
+pytest-xdist==3.8.0
+pyyaml==6.0.4
+requests==2.34.2
+nose2==0.15.1

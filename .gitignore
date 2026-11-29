@@ -1,0 +1,7 @@
+# Builds y entornos (se generan fuera del repo por defecto; ver README)
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+results/tmp.md
