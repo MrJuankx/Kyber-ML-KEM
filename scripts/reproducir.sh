@@ -69,6 +69,7 @@ bench() {
   tail -14 "$OUT/raw/openssl_speed.txt"
   "$VPY" "$REPO/scripts/benchmark.py" --reps "${REPS:-1000}" --warmup 50 --out "$OUT" --plot 2>&1 \
     | grep -v faulthandler | anon > "$OUT/raw/benchmark_python_stdout.txt"
+  "$VPY" "$REPO/scripts/graficas.py" "$OUT"
   anon < "$OUT/resultados_python.md" > "$OUT/tmp.md" && mv "$OUT/tmp.md" "$OUT/resultados_python.md"
 }
 

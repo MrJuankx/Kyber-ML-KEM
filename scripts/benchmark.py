@@ -176,6 +176,14 @@ def main():
                         "operacion": "total_intercambio", "n": args.reps, "mediana_us": round(total, 2),
                         "p25_us": "", "p75_us": "", "media_us": ""})
 
+    # Muestras individuales (para gráficas de distribución)
+    (out / "raw").mkdir(exist_ok=True)
+    with open(out / "raw" / "muestras_python.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["esquema", "familia", "operacion", "tiempo_us"])
+        for nombre, familia, _, ops in resultados:
+            w.writerows((nombre, familia, op, round(t, 2)) for op, ts in ops.items() for t in ts)
+
     for nombre_csv, filas in (("tiempos_python.csv", filas_t), ("tamanos.csv", filas_s)):
         with open(out / nombre_csv, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(filas[0]))

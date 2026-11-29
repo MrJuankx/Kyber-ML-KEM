@@ -9,28 +9,28 @@ MODULESDIR: "/mingw64/lib/ossl-modules"
 Seeding source: os-specific
 CPUINFO: OPENSSL_ia32cap=0xfffaf38fffebffff:0x18405fc6f3bfa7a9
 
-Doing 256 bits  ecdh ops for 5s: 67774 256-bits ECDH ops in 4.25s
-Doing 384 bits  ecdh ops for 5s: 3160 384-bits ECDH ops in 4.47s
-Doing 521 bits  ecdh ops for 5s: 1724 521-bits ECDH ops in 4.52s
-Doing 253 bits  ecdh ops for 5s: 108514 253-bits ECDH ops in 4.67s
-Doing 448 bits  ecdh ops for 5s: 22896 448-bits ECDH ops in 4.91s
-Doing 2048 bits  ffdh ops for 5s: 11109 2048-bits FFDH ops in 4.20s
-Doing 3072 bits  ffdh ops for 5s: 4692 3072-bits FFDH ops in 4.05s
-Doing 4096 bits  ffdh ops for 5s: 2237 4096-bits FFDH ops in 4.59s
+Doing 256 bits  ecdh ops for 5s: 103566 256-bits ECDH ops in 4.89s
+Doing 384 bits  ecdh ops for 5s: 5139 384-bits ECDH ops in 4.66s
+Doing 521 bits  ecdh ops for 5s: 2492 521-bits ECDH ops in 4.75s
+Doing 253 bits  ecdh ops for 5s: 126590 253-bits ECDH ops in 4.25s
+Doing 448 bits  ecdh ops for 5s: 28561 448-bits ECDH ops in 4.58s
+Doing 2048 bits  ffdh ops for 5s: 16794 2048-bits FFDH ops in 4.73s
+Doing 3072 bits  ffdh ops for 5s: 6122 3072-bits FFDH ops in 4.47s
+Doing 4096 bits  ffdh ops for 5s: 3208 4096-bits FFDH ops in 4.52s
 Doing 8192 bits  ffdh ops for 5s: version: 3.4.1
 built on: Tue Feb 11 22:23:12 2025 UTC
 options: bn(64,64)
 compiler: gcc -m64 -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_MT -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZLIB_SHARED -DNDEBUG -DOPENSSLBIN="\\"/mingw64/bin\\""
 CPUINFO: OPENSSL_ia32cap=0xfffaf38fffebffff:0x18405fc6f3bfa7a9
                               op      op/s
- 256 bits ecdh (nistp256)   0.0001s  15946.8
- 384 bits ecdh (nistp384)   0.0014s    707.1
- 521 bits ecdh (nistp521)   0.0026s    381.8
- 253 bits ecdh (X25519)   0.0000s  23227.1
- 448 bits ecdh (X448)   0.0002s   4666.7
+ 256 bits ecdh (nistp256)   0.0000s  21176.4
+ 384 bits ecdh (nistp384)   0.0009s   1103.7
+ 521 bits ecdh (nistp521)   0.0019s    524.6
+ 253 bits ecdh (X25519)   0.0000s  29785.9
+ 448 bits ecdh (X448)   0.0002s   6238.6
                        op     op/s
-2048 bits ffdh   0.0004s   2643.0
-3072 bits ffdh   0.0009s   1159.4
-4096 bits ffdh   0.0021s    487.0
-8192 bits ffdh   0.0085s    118.3
-512 8192-bits FFDH ops in 4.33s
+2048 bits ffdh   0.0003s   3547.2
+3072 bits ffdh   0.0007s   1370.0
+4096 bits ffdh   0.0014s    710.4
+8192 bits ffdh   0.0064s    155.9
+682 8192-bits FFDH ops in 4.38s

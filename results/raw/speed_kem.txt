@@ -12,22 +12,22 @@ OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TAR
 CPU exts active:  ADX AES AVX AVX2 AVX512 BMI1 BMI2 PCLMULQDQ VPCLMULQDQ POPCNT SSE SSE2 SSE3
 Speed test
 ==========
-Started at 2026-11-28 20:38:02
+Started at 2026-11-28 21:08:02
 Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
 ------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
 ML-KEM-512                           |            |                |                 |            |                           |           
-keygen                               |     104086 |          5.000 |          48.037 |    457.206 |                       479 |       3564
-encaps                               |      94393 |          5.001 |          52.981 |    385.339 |                       527 |       1454
-decaps                               |      75299 |          5.002 |          66.429 |    505.008 |                       662 |       3177
+keygen                               |     207678 |          5.007 |          24.109 |    463.419 |                       241 |        408
+encaps                               |     204737 |          5.001 |          24.426 |    507.402 |                       244 |        130
+decaps                               |     167662 |          5.000 |          29.822 |    492.908 |                       297 |        197
 public key bytes: 800, ciphertext bytes: 768, secret key bytes: 1632, shared secret key bytes: 32, NIST level: 1, IND-CCA: Y
 ML-KEM-768                           |            |                |                 |            |                           |           
-keygen                               |      78047 |          5.004 |          64.115 |    385.111 |                       640 |       1600
-encaps                               |      64382 |          5.002 |          77.693 |    405.635 |                       775 |       2221
-decaps                               |      62590 |          5.000 |          79.885 |    490.272 |                       797 |       1539
+keygen                               |     135601 |          5.001 |          36.880 |    529.626 |                       369 |        289
+encaps                               |     132991 |          5.000 |          37.597 |    523.094 |                       375 |        192
+decaps                               |     112912 |          5.003 |          44.309 |    624.199 |                       442 |        261
 public key bytes: 1184, ciphertext bytes: 1088, secret key bytes: 2400, shared secret key bytes: 32, NIST level: 3, IND-CCA: Y
 ML-KEM-1024                          |            |                |                 |            |                           |           
-keygen                               |      62262 |          5.009 |          80.450 |    682.923 |                       805 |       2425
-encaps                               |      57672 |          5.006 |          86.801 |    717.761 |                       866 |       2759
-decaps                               |      46936 |          5.000 |         106.528 |    683.908 |                      1064 |       4790
+keygen                               |      91728 |          5.007 |          54.585 |    716.219 |                       546 |        197
+encaps                               |      93555 |          5.012 |          53.573 |    734.409 |                       535 |        261
+decaps                               |      79132 |          5.000 |          63.186 |    748.282 |                       631 |        297
 public key bytes: 1568, ciphertext bytes: 1568, secret key bytes: 3168, shared secret key bytes: 32, NIST level: 5, IND-CCA: Y
-Ended at 2026-11-28 20:38:47
+Ended at 2026-11-28 21:08:48
