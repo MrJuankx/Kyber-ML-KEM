@@ -1,0 +1,40 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.2, pytest-9.2.0, pluggy-1.7.0 -- <work>\venv\Scripts\python.exe
+rootdir: <repo>\third_party\liboqs
+plugins: xdist-3.8.0
+collecting ... collected 3205 items / 2794 deselected / 411 selected
+
+tests/test_kat.py::test_kem[ML-KEM-512] PASSED                           [  4%]
+tests/test_kat.py::test_kem[ML-KEM-768] PASSED                           [  5%]
+tests/test_kat.py::test_kem[ML-KEM-1024] PASSED                          [  5%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-512] PASSED  [ 14%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-768] PASSED  [ 15%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-1024] PASSED [ 15%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-512] PASSED [ 24%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-768] PASSED [ 25%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-1024] PASSED [ 25%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-512] PASSED [ 34%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-768] PASSED [ 35%]
+tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-1024] PASSED [ 35%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_keygen[ML-KEM-512] PASSED [ 44%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_keygen[ML-KEM-768] PASSED [ 45%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_keygen[ML-KEM-1024] PASSED [ 45%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_encaps[ML-KEM-512] PASSED [ 54%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_encaps[ML-KEM-768] PASSED [ 54%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_encaps[ML-KEM-1024] PASSED [ 55%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_decaps[ML-KEM-512] PASSED [ 64%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_decaps[ML-KEM-768] PASSED [ 64%]
+tests/test_wycheproof_vectors.py::test_wycheproof_vec_kem_decaps[ML-KEM-1024] PASSED [ 65%]
+tests/test_cmdline.py::test_examples[example_kem] PASSED                 [ 70%]
+tests/test_cmdline.py::test_kem[ML-KEM-512] PASSED                       [ 74%]
+tests/test_cmdline.py::test_kem[ML-KEM-768] PASSED                       [ 75%]
+tests/test_cmdline.py::test_kem[ML-KEM-1024] PASSED                      [ 75%]
+tests/test_mem.py::test_mem_kem[ML-KEM-512] PASSED                       [ 84%]
+tests/test_mem.py::test_mem_kem[ML-KEM-768] PASSED                       [ 85%]
+tests/test_mem.py::test_mem_kem[ML-KEM-1024] PASSED                      [ 85%]
+tests/test_alg_info.py::test_alg_info_kem[ML-KEM-512] PASSED             [ 94%]
+tests/test_alg_info.py::test_alg_info_kem[ML-KEM-768] PASSED             [ 95%]
+tests/test_alg_info.py::test_alg_info_kem[ML-KEM-1024] PASSED            [ 95%]
+
+=========================== short test summary info ===========================
+======== 31 passed, 380 skipped, 2794 deselected in 197.61s (0:03:17) =========

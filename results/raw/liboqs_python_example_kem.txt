@@ -1,0 +1,27 @@
+liboqs-python faulthandler is disabled
+liboqs version: 0.16.0
+liboqs-python version: 0.16.0.2
+Enabled KEM mechanisms:
+('ML-KEM-512', 'ML-KEM-768', 'ML-KEM-1024')
+Key encapsulation details:
+{'claimed_nist_level': 1,
+ 'is_ind_cca': True,
+ 'length_ciphertext': 768,
+ 'length_keypair_seed': 64,
+ 'length_public_key': 800,
+ 'length_secret_key': 1632,
+ 'length_shared_secret': 32,
+ 'name': 'ML-KEM-512',
+ 'version': 'FIPS203'}
+Shared secretes coincide: True
+Key encapsulation details:
+{'claimed_nist_level': 1,
+ 'is_ind_cca': True,
+ 'length_ciphertext': 768,
+ 'length_keypair_seed': 64,
+ 'length_public_key': 800,
+ 'length_secret_key': 1632,
+ 'length_shared_secret': 32,
+ 'name': 'ML-KEM-512',
+ 'version': 'FIPS203'}
+Shared secretes coincide: True

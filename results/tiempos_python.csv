@@ -1,0 +1,40 @@
+esquema,familia,nivel_bits,operacion,n,mediana_us,p25_us,p75_us,media_us
+ML-KEM-512,ML-KEM (liboqs),128 (cat. 1),keygen,1000,23.3,23.2,23.6,25.16
+ML-KEM-512,ML-KEM (liboqs),128 (cat. 1),encaps,1000,26.3,26.0,37.95,38.56
+ML-KEM-512,ML-KEM (liboqs),128 (cat. 1),decaps,1000,38.5,30.1,49.1,42.19
+ML-KEM-512,ML-KEM (liboqs),128 (cat. 1),total_intercambio,1000,88.1,,,
+ML-KEM-768,ML-KEM (liboqs),192 (cat. 3),keygen,1000,36.9,36.6,37.6,40.75
+ML-KEM-768,ML-KEM (liboqs),192 (cat. 3),encaps,1000,38.8,38.4,56.4,61.35
+ML-KEM-768,ML-KEM (liboqs),192 (cat. 3),decaps,1000,67.55,62.4,75.3,85.36
+ML-KEM-768,ML-KEM (liboqs),192 (cat. 3),total_intercambio,1000,143.25,,,
+ML-KEM-1024,ML-KEM (liboqs),256 (cat. 5),keygen,1000,82.15,65.93,91.3,87.68
+ML-KEM-1024,ML-KEM (liboqs),256 (cat. 5),encaps,1000,82.3,71.6,94.18,90.13
+ML-KEM-1024,ML-KEM (liboqs),256 (cat. 5),decaps,1000,66.75,61.1,101.95,80.75
+ML-KEM-1024,ML-KEM (liboqs),256 (cat. 5),total_intercambio,1000,231.2,,,
+X25519,ECDH (cryptography),128,keygen,1000,57.9,51.82,62.1,59.82
+X25519,ECDH (cryptography),128,derivar,1000,45.5,39.6,46.8,56.09
+X25519,ECDH (cryptography),128,total_intercambio,1000,206.8,,,
+X448,ECDH (cryptography),224,keygen,1000,346.3,345.3,358.65,400.19
+X448,ECDH (cryptography),224,derivar,1000,478.7,475.2,684.48,662.03
+X448,ECDH (cryptography),224,total_intercambio,1000,1650.0,,,
+P-256,ECDH (cryptography),128,keygen,1000,16.0,15.9,17.98,19.36
+P-256,ECDH (cryptography),128,derivar,1000,47.3,47.1,61.7,59.12
+P-256,ECDH (cryptography),128,total_intercambio,1000,126.6,,,
+P-384,ECDH (cryptography),192,keygen,1000,1065.4,982.32,1506.25,1346.4
+P-384,ECDH (cryptography),192,derivar,1000,991.3,962.9,1367.75,1347.62
+P-384,ECDH (cryptography),192,total_intercambio,1000,4113.4,,,
+P-521,ECDH (cryptography),256,keygen,1000,2395.6,2269.05,3271.3,2928.2
+P-521,ECDH (cryptography),256,derivar,1000,2329.35,2245.4,3259.42,2871.05
+P-521,ECDH (cryptography),256,total_intercambio,1000,9449.9,,,
+ffdhe2048,FFDH (cryptography),112,keygen,1000,349.15,325.9,453.4,536.66
+ffdhe2048,FFDH (cryptography),112,derivar,1000,404.45,333.85,466.62,479.01
+ffdhe2048,FFDH (cryptography),112,total_intercambio,1000,1507.2,,,
+ffdhe3072,FFDH (cryptography),128,keygen,1000,1034.5,951.78,1169.67,1379.1
+ffdhe3072,FFDH (cryptography),128,derivar,1000,963.4,807.23,1095.98,1052.77
+ffdhe3072,FFDH (cryptography),128,total_intercambio,1000,3995.8,,,
+ffdhe4096,FFDH (cryptography),~150,keygen,1000,2057.55,1840.75,2431.55,2546.4
+ffdhe4096,FFDH (cryptography),~150,derivar,1000,1864.55,1658.5,2147.52,2198.52
+ffdhe4096,FFDH (cryptography),~150,total_intercambio,1000,7844.2,,,
+ffdhe8192,FFDH (cryptography),~192,keygen,1000,9455.35,8105.58,11622.42,10764.12
+ffdhe8192,FFDH (cryptography),~192,derivar,1000,8030.2,7172.07,10138.08,9440.22
+ffdhe8192,FFDH (cryptography),~192,total_intercambio,1000,34971.1,,,

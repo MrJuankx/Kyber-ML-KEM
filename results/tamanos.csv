@@ -1,0 +1,13 @@
+esquema,familia,nivel_bits,clave_publica_B,clave_secreta_B,texto_cifrado_B,secreto_compartido_B
+ML-KEM-512,ML-KEM (liboqs),128 (cat. 1),800,1632,768,32
+ML-KEM-768,ML-KEM (liboqs),192 (cat. 3),1184,2400,1088,32
+ML-KEM-1024,ML-KEM (liboqs),256 (cat. 5),1568,3168,1568,32
+X25519,ECDH (cryptography),128,32,32,32,32
+X448,ECDH (cryptography),224,56,56,56,56
+P-256,ECDH (cryptography),128,65,32,65,32
+P-384,ECDH (cryptography),192,97,48,97,48
+P-521,ECDH (cryptography),256,133,66,133,66
+ffdhe2048,FFDH (cryptography),112,256,29,256,256
+ffdhe3072,FFDH (cryptography),128,384,35,384,384
+ffdhe4096,FFDH (cryptography),~150,512,41,512,512
+ffdhe8192,FFDH (cryptography),~192,1024,50,1024,1024

@@ -1,0 +1,12 @@
+liboqs-python faulthandler is disabled
+INFO:oqs.oqs:liboqs-python faulthandler is disabled
+tests.test_kem.test_free_twice ... ok
+tests.test_kem.test_not_enabled ... ok
+tests.test_kem.test_not_supported ... ok
+tests.test_kem.test_python_attributes ... ok
+tests.test_kem.test_wrong_length_secret_key ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

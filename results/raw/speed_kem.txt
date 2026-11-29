@@ -1,0 +1,33 @@
+Configuration info
+==================
+Target platform:  AMD64-Windows-10.0.26200
+Compiler:         gcc (14.2.0)
+Compile options:  [-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wno-maybe-uninitialized;-Wbad-function-cast;-Wno-unknown-pragmas;-Wno-unused-parameter]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+OpenSSL enabled:  Yes (OpenSSL 3.4.1 11 Feb 2025)
+AES:              NI
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  ADX AES AVX AVX2 AVX512 BMI1 BMI2 PCLMULQDQ VPCLMULQDQ POPCNT SSE SSE2 SSE3
+Speed test
+==========
+Started at 2026-11-28 20:38:02
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-KEM-512                           |            |                |                 |            |                           |           
+keygen                               |     104086 |          5.000 |          48.037 |    457.206 |                       479 |       3564
+encaps                               |      94393 |          5.001 |          52.981 |    385.339 |                       527 |       1454
+decaps                               |      75299 |          5.002 |          66.429 |    505.008 |                       662 |       3177
+public key bytes: 800, ciphertext bytes: 768, secret key bytes: 1632, shared secret key bytes: 32, NIST level: 1, IND-CCA: Y
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |      78047 |          5.004 |          64.115 |    385.111 |                       640 |       1600
+encaps                               |      64382 |          5.002 |          77.693 |    405.635 |                       775 |       2221
+decaps                               |      62590 |          5.000 |          79.885 |    490.272 |                       797 |       1539
+public key bytes: 1184, ciphertext bytes: 1088, secret key bytes: 2400, shared secret key bytes: 32, NIST level: 3, IND-CCA: Y
+ML-KEM-1024                          |            |                |                 |            |                           |           
+keygen                               |      62262 |          5.009 |          80.450 |    682.923 |                       805 |       2425
+encaps                               |      57672 |          5.006 |          86.801 |    717.761 |                       866 |       2759
+decaps                               |      46936 |          5.000 |         106.528 |    683.908 |                      1064 |       4790
+public key bytes: 1568, ciphertext bytes: 1568, secret key bytes: 3168, shared secret key bytes: 32, NIST level: 5, IND-CCA: Y
+Ended at 2026-11-28 20:38:47

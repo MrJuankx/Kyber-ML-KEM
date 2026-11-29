@@ -1,0 +1,23 @@
+liboqs-python faulthandler is disabled
+OK    test_correctness('ML-KEM-512',)
+OK    test_correctness('ML-KEM-768',)
+OK    test_correctness('ML-KEM-1024',)
+OK    test_free_twice
+OK    test_not_enabled
+OK    test_not_supported
+OK    test_python_attributes
+OK    test_seed_generation('ML-KEM-512',)
+OK    test_seed_generation('ML-KEM-768',)
+OK    test_seed_generation('ML-KEM-1024',)
+OK    test_wrong_ciphertext('ML-KEM-512',)
+OK    test_wrong_ciphertext('ML-KEM-768',)
+OK    test_wrong_ciphertext('ML-KEM-1024',)
+OK    test_wrong_length_ciphertext('ML-KEM-512',)
+OK    test_wrong_length_ciphertext('ML-KEM-768',)
+OK    test_wrong_length_ciphertext('ML-KEM-1024',)
+OK    test_wrong_length_public_key('ML-KEM-512',)
+OK    test_wrong_length_public_key('ML-KEM-768',)
+OK    test_wrong_length_public_key('ML-KEM-1024',)
+OK    test_wrong_length_secret_key
+
+Resultado: 20 correctas, 0 fallidas
