@@ -143,6 +143,7 @@ seguridad **nula** frente a un computador cuántico (algoritmo de Shor), sea cua
 |---|---|
 | `scripts/benchmark.py` | Llama a `oqs` (liboqs-python) y a `cryptography` con la misma metodología y genera los CSV, la tabla Markdown y el gráfico. |
 | `scripts/run_liboqs_python_tests.py` | Ejecuta las pruebas oficiales `tests/test_kem.py` de liboqs-python sin modificarlas (ver [nota](#pruebas-de-liboqs-python-en-windows)). |
+| `ENTORNO.md` | Máquina, herramientas y versiones exactas (incluye `pip freeze`). |
 | `scripts/graficas.py` | Genera las 14 gráficas de `results/graficas/` a partir de los CSV y las salidas crudas. |
 | `scripts/reproducir.sh` | Orquesta compilación, pruebas y mediciones (comandos de CMake, pytest, `speed_kem`, `openssl speed`). |
 
